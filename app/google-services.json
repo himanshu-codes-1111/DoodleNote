@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "384848875787",
+    "project_id": "doodlenote-beccd",
+    "storage_bucket": "doodlenote-beccd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384848875787:android:2c8d022e004d2fe888920e",
+        "android_client_info": {
+          "package_name": "com.example.doodlenote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_On3rEcqQ207J4V9kr2qF3LqoLiq5i2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

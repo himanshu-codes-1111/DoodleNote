@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    android:background="@drawable/purplebg"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imgLogout"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/logoutwhite"
+        android:layout_marginTop="5dp"
+        android:layout_alignParentStart="true"
+        android:contentDescription="Logout" />
+
+    <ImageView
+        android:id="@+id/imgStickyNote"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/stickynote"
+        android:layout_marginLeft="100dp"
+        android:contentDescription="Sticky Note" />
+
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DoodleNote"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_toEndOf="@id/imgStickyNote"
+        android:layout_alignTop="@id/imgStickyNote"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="10dp"
+        android:textColor="@android:color/white"
+        android:fontFamily="sans-serif-condensed" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:layout_below="@id/imgStickyNote"
+        android:layout_marginTop="20dp"
+        android:paddingBottom="100dp" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddNote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/add"
+        app:fabSize="normal"
+        android:tint="@color/white"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="16dp" />
+
+</RelativeLayout>

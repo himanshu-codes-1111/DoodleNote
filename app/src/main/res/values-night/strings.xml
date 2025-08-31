@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_up">Sign Up</string>
+    <string name="enter_your_name">Enter Your Name</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="sign_up_txt">Sign Up</string>
+    <string name="don_t_have_an_account_sign_up">Don\'t have an Account? Sign Up</string>
+    <string name="login">Login</string>
+    <string name="log_in">Log In</string>
+    <string name="note_title">Note Title</string>
+    <string name="enter_email">Enter Email</string>
+</resources>

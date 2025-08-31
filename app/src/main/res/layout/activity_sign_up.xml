@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignUpActivity">
+
+    <ImageView
+        android:id="@+id/abstractImage"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/abstractauthenticate">
+    </ImageView>
+
+    <TextView
+        android:id="@+id/txtSignUpHeading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/abstractImage"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:fontFamily="sans-serif-condensed"
+        android:text="@string/sign_up">
+    </TextView>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/emailLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtSignUpHeading"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="30dp"
+        android:layout_centerHorizontal="true">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/enter_email"
+            android:fontFamily="sans-serif-condensed"
+            android:inputType="textEmailAddress"
+            android:maxLength="100"
+            android:lines="1"
+            android:imeOptions="actionNext">
+        </com.google.android.material.textfield.TextInputEditText>
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/passwordLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/emailLayout"
+        android:layout_marginStart="30dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        app:passwordToggleEnabled="true">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/enter_password"
+            android:fontFamily="sans-serif-condensed"
+            android:inputType="textPassword"
+            android:maxLength="50"
+            android:imeOptions="actionDone">
+        </com.google.android.material.textfield.TextInputEditText>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/signUpButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        style="@style/Widget.AppCompat.Button"
+        android:layout_below="@id/passwordLayout"
+        android:layout_marginStart="22dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:fontFamily="sans-serif-condensed"
+        android:textStyle="bold"
+        android:text="@string/sign_up_txt">
+    </Button>
+
+    <TextView
+        android:id="@+id/redirectToLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/already_have_an_account_log_in"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="10dp"
+        android:textSize="17sp"
+        android:textColor="#1143d9"
+        android:fontFamily="sans-serif-condensed">
+    </TextView>
+
+</RelativeLayout>

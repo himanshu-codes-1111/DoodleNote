@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">DoodleNote</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="enter_your_name">Enter Your Name</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="sign_up_txt">Sign Up</string>
+    <string name="already_have_an_account_log_in">Already have an Account? Log In</string>
+    <string name="don_t_have_an_account_sign_up">Don\'t have an Account? Sign Up</string>
+    <string name="login">Login</string>
+    <string name="log_in">Log In</string>
+    <string name="note_title">Note Title</string>
+    <string name="note_description">Note Description</string>
+    <string name="enter_email">Enter Email</string>
+</resources>
